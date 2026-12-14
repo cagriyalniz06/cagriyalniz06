@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Çağrı 👋
 
-<!--
-**cagriyalniz06/cagriyalniz06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student (2028), focusing on machine learning engineering.
 
-Here are some ideas to get you started:
+## What I'm working on
+- 🔨 [**mini-autograd**](https://github.com/cagriyalniz06/mini-autograd): a tiny autograd engine and neural network library built from scratch
+- 📚 Learning: PyTorch, tensors, MLOps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+Python · NumPy · pandas · Git
+
+## Roadmap
+- [ ] End-to-end ML system (FastAPI + Docker + CI)
+- [ ] RAG system with evaluation
+- [ ] LoRA fine-tuning
+
+## Contact
+[LinkedIn linkin](https://www.linkedin.com/in/%C3%A7a%C4%9Fr%C4%B1-yalniz-7389bb329) · [mail adresin](cagriyalniz620@gmail.com)
