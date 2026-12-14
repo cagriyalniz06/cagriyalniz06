@@ -1,6 +1,6 @@
 # Hi, I'm Çağrı 👋
 
-Computer Engineering student (2028), focusing on machine learning engineering.
+Computer Engineering student (graduating 2028), focusing on machine learning engineering.
 
 ## What I'm working on
 - 🔨 [**mini-autograd**](https://github.com/cagriyalniz06/mini-autograd): a tiny autograd engine and neural network library built from scratch
