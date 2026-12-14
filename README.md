@@ -15,4 +15,4 @@ Python · NumPy · pandas · Git
 - [ ] LoRA fine-tuning
 
 ## Contact
-[LinkedIn linkin](https://www.linkedin.com/in/%C3%A7a%C4%9Fr%C4%B1-yalniz-7389bb329) · [mail adresin](cagriyalniz620@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/%C3%A7a%C4%9Fr%C4%B1-yalniz-7389bb329) · [mail](cagriyalniz620@gmail.com)
